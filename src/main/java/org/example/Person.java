@@ -17,7 +17,7 @@ package org.example;
 
         public void displayEmpDetails() {
             display();
-            System.out.println("Employee ID : " + employeeID);
+            System.out.println(" Employee ID : " + employeeID);
             System.out.println("Department : " + Department);
             System.out.println("Designation : " + Designation);
         }

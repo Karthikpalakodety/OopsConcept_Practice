@@ -7,7 +7,7 @@ public class ConstructorEx {
         this.brand=brand;
         this.price=price;
     }
-    public void display(){
+    public  void display(){
         System.out.println("Brand name : " +brand);
         System.out.println("price  : " +price);
     }

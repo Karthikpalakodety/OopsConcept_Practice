@@ -5,7 +5,7 @@ public interface MusicType {
 }
 class Guitar implements MusicType{
     public void play() {
-        System.out.println("Play guitar..");
+        System.out. println("Play guitar..");
     }
 }
 class Piano implements MusicType{

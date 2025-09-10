@@ -12,7 +12,7 @@ class Car extends Vehicle {
     int numberOfDoors;
 
     public void Music() {
-        System.out.println("Music system is available in car");
+        System.out.println("Music  system is available in car");
     }
     public void displayCarDetails() {
         Details();

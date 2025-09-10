@@ -13,6 +13,6 @@ public class thisEx {
         System.out.println("Inside constructor:");
         System.out.println("Local variable temp = " + temp);
         System.out.println("Instance variable name = " + this.name);
-        System.out.println("Instance variable rollNumber = " + this.rollNumber);
+        System.out.println("Instance  variable rollNumber = " + this.rollNumber);
     }
 }

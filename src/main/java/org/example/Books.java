@@ -9,7 +9,7 @@ public class Books {
         this.Author=Author;
         this.Price=Price;
     }
-    public void displayDetails() {
+    public  void displayDetails() {
         System.out.println("Title: " + Title);
         System.out.println("Author: " + Author);
         System.out.println("Price: Rs. " + Price);

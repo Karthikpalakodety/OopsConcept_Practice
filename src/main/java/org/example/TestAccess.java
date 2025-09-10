@@ -11,8 +11,8 @@ public class TestAccess {
        // System.out.println(" Access classes are :");
         System.out.println("Public Variable is : " + publicVar );
         System.out.println("Protected Variable is : " + protectedVar);
-        System.out.println("Default Variable is : " + varaible);
-        System.out.println("Private Variable is: " + privateVar);
+        System.out.println(" Default Variable is : " + varaible);
+        System.out.println(" Private Variable is: " + privateVar);
     }
 
 }

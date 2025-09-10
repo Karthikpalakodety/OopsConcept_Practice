@@ -13,7 +13,7 @@ public class MobileEx {
     public MobileEx(String brand, double price) {
         this.brand = brand;
         this.price = price;
-        this.model = "Not specified";
+        this.model = "Not  specified";
     }
     public MobileEx(String brand, String model, double price) {
         this.brand = brand;

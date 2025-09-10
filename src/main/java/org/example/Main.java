@@ -109,7 +109,7 @@ public class Main {
 
 /*      int num = 5;                                         //Squareroot
         int result = SquareCal.square(num);
-        System.out.println("The square of " + num + " is: " + result);*/
+        System.out .println("The square of " + num + " is: " + result);*/
 
     }
 }

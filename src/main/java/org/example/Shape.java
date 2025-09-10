@@ -7,7 +7,7 @@ public class Shape {
 }
 class Circle extends Shape{
     public void draw() {
-        System.out.println("Draw a Circle..");
+        System.out.println("Draw  a Circle..");
     }
 }
 class Rectangle extends Shape{

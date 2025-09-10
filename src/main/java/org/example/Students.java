@@ -17,7 +17,7 @@ public class Students {
     }
 
     public void display() {
-        System.out.println("Marks of three subjects:");
+        System.out.println(" Marks of three subjects:");
         System.out.println("Subject 1: " + s1);
         System.out.println("Subject 2: " + s2);
         System.out.println("Subject 3: " + s3);

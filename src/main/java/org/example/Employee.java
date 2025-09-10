@@ -22,7 +22,7 @@ public class Employee {
     }
 
     public double getSalary() {
-        return Salary;
+         return Salary;
     }
 
     public void setSalary(double salary) {

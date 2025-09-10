@@ -13,7 +13,7 @@ public class Main {
         System.out.println(p2);
         System.out.println(p3);
 
-        System.out.println("p1 is equal to p2 : " + p1.equals(p2));
-        System.out.println("p1 is equal to p3 : " + p1.equals(p3));
+        System.out.println("p1  is equal to p2 : " + p1.equals(p2));
+        System.out.println("p1  is equal to p3 : " + p1.equals(p3));
     }
 }

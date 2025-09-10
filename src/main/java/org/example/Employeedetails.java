@@ -12,7 +12,7 @@ public class Employeedetails {
         this.Branch=Branch;
     }
     public void Display(){
-        System.out.println("Employee Name : " +Name);
+        System.out.println("Employee Name : " + Name);
         System.out.println("Employee ID :  " +empId );
         System.out.println("Designation : " + Designation);
         System.out.println("Department : " + Branch);
